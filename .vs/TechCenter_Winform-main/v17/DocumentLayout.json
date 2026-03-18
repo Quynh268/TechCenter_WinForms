@@ -1,0 +1,584 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_dangkylop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_dangkylop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\giaovienuc\\uc_themgiaovien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\giaovienuc\\uc_themgiaovien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\hocvienuc\\uc_themhocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\hocvienuc\\uc_themhocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\techcenter-main\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\techcenter-main\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\hocvienuc\\uc_hocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\hocvienuc\\uc_hocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\lophocuc\\uc_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\lophocuc\\uc_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\dangky_thanhtoanuc\\uc_bienlai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\dangky_thanhtoanuc\\uc_bienlai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\techcenter-main\\usercontrols\\lophocuc\\uc_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\lophocuc\\uc_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\bll\\bll_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|solutionrelative:bll\\bll_lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_hocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_hocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\utils\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\utils\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\report\\receiptdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\report\\receiptdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\dangky_thanhtoanuc\\uc_thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\dangky_thanhtoanuc\\uc_thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\techcenter-main\\usercontrols\\khoahocuc\\uc_themkhoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\khoahocuc\\uc_themkhoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\uc_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\uc_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\khoahocuc\\uc_themkhoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\khoahocuc\\uc_themkhoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65CEE3A8-42F5-48E3-BC54-C41CD8344AF7}|DTO\\DTO.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dto\\provincemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65CEE3A8-42F5-48E3-BC54-C41CD8344AF7}|DTO\\DTO.csproj|solutionrelative:dto\\provincemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\bll\\bll_dangkylop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|solutionrelative:bll\\bll_dangkylop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_uudai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_uudai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\bll\\bll_uudai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|solutionrelative:bll\\bll_uudai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\dangky_thanhtoanuc\\uc_dangkymoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\dangky_thanhtoanuc\\uc_dangkymoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dal\\dal_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C9B638-2273-4200-B6CB-4CF6E9B10158}|DAL\\DAL.csproj|solutionrelative:dal\\dal_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\techcenter-main\\usercontrols\\uc_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\uc_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\uudaiuc\\uc_uudai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\uudaiuc\\uc_uudai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\techcenter-main\\usercontrols\\lophocuc\\uc_themlophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF20747B-D654-4017-A422-4AA53565CEEE}|TechCenter-main\\TechCenter-main.csproj|solutionrelative:techcenter-main\\usercontrols\\lophocuc\\uc_themlophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\bll\\bll_lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A164BC-DEAA-443E-A898-0320784FF85D}|BLL\\BLL.csproj|solutionrelative:bll\\bll_lichhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65CEE3A8-42F5-48E3-BC54-C41CD8344AF7}|DTO\\DTO.csproj|c:\\users\\thinkpad\\documents\\ky7\\khoaluan\\khoaluan\\final\\techcenter-main\\techcenter\\techcenter_winform-main\\dto\\dto_chungchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65CEE3A8-42F5-48E3-BC54-C41CD8344AF7}|DTO\\DTO.csproj|solutionrelative:dto\\dto_chungchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DataProvider.cs",
+              "RelativeDocumentMoniker": "DAL\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DataProvider.cs",
+              "RelativeToolTip": "DAL\\DataProvider.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAACEAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:00:42.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_ThemGiaoVien.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\GiaoVienUC\\UC_ThemGiaoVien.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\GiaoVienUC\\UC_ThemGiaoVien.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\GiaoVienUC\\UC_ThemGiaoVien.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\GiaoVienUC\\UC_ThemGiaoVien.cs",
+              "ViewState": "AQIAABEBAAAAAAAAAAAmwCEBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:40:21.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\frmMain.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\frmMain.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\frmMain.cs",
+              "RelativeToolTip": "TechCenter-main\\frmMain.cs",
+              "ViewState": "AQIAALIAAAAAAAAAAAAuwMcAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T00:54:10.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\frmLogin.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter_Winform-main\\TechCenter-main\\frmLogin.cs [Design]",
+              "RelativeToolTip": "..\\..\\TechCenter_Winform-main\\TechCenter-main\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:15:28.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UC_HocVien.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\HocVienUC\\UC_HocVien.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\HocVienUC\\UC_HocVien.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\HocVienUC\\UC_HocVien.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\HocVienUC\\UC_HocVien.cs",
+              "ViewState": "AQIAALkAAAAAAAAAAAAowMYAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T18:07:01.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\frmMain.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\frmMain.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter_Winform-main\\TechCenter-main\\frmMain.cs [Design]",
+              "RelativeToolTip": "..\\..\\TechCenter_Winform-main\\TechCenter-main\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T22:10:22.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DAL_DangKyLop.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_DangKyLop.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_DangKyLop.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_DangKyLop.cs",
+              "RelativeToolTip": "DAL\\DAL_DangKyLop.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAD4v1kAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:54:36.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UC_ThemHocVien.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\HocVienUC\\UC_ThemHocVien.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\HocVienUC\\UC_ThemHocVien.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\HocVienUC\\UC_ThemHocVien.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\HocVienUC\\UC_ThemHocVien.cs",
+              "ViewState": "AQIAAIsBAAAAAAAAAAAAANEBAABdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:26:31.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\Services\\EmailService.cs",
+              "RelativeToolTip": "TechCenter-main\\Services\\EmailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:42:21.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UC_LopHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs",
+              "ViewState": "AQIAAL8BAAAAAAAAAAAAANMBAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:07:34.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BLL_LopHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_LopHoc.cs",
+              "RelativeDocumentMoniker": "BLL\\BLL_LopHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_LopHoc.cs",
+              "RelativeToolTip": "BLL\\BLL_LopHoc.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAswHgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T21:16:00.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DAL_LopHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_LopHoc.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_LopHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_LopHoc.cs",
+              "RelativeToolTip": "DAL\\DAL_LopHoc.cs",
+              "ViewState": "AQIAAB4BAAAAAAAAAAAuwDABAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:47:23.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DAL_KhoaHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_KhoaHoc.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_KhoaHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_KhoaHoc.cs",
+              "RelativeToolTip": "DAL\\DAL_KhoaHoc.cs",
+              "ViewState": "AQIAAG4AAAAAAAAAAAAAwIEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:58:36.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DAL_HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_HoaDon.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_HoaDon.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_HoaDon.cs",
+              "RelativeToolTip": "DAL\\DAL_HoaDon.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAIAwwE0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:08:13.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UC_LopHoc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs [Design]",
+              "RelativeToolTip": "..\\..\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_LopHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T21:20:23.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReceiptDocument.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\Report\\ReceiptDocument.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\Report\\ReceiptDocument.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\Report\\ReceiptDocument.cs",
+              "RelativeToolTip": "TechCenter-main\\Report\\ReceiptDocument.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAuwHUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T18:35:37.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DTO_ChungChi.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DTO\\DTO_ChungChi.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_ChungChi.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DTO\\DTO_ChungChi.cs",
+              "RelativeToolTip": "DTO\\DTO_ChungChi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:39:09.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\Utils\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\Utils\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\Utils\\PasswordHelper.cs",
+              "RelativeToolTip": "TechCenter-main\\Utils\\PasswordHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:01:05.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UC_ThanhToan.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_ThanhToan.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_ThanhToan.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_ThanhToan.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_ThanhToan.cs",
+              "ViewState": "AQIAALEAAAAAAAAAAAAwwLQAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:30:53.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UC_ThemKhoaHoc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs [Design]",
+              "RelativeToolTip": "..\\..\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:56:30.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DAL_HocVien.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_HocVien.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_HocVien.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_HocVien.cs",
+              "RelativeToolTip": "DAL\\DAL_HocVien.cs",
+              "ViewState": "AQIAAEYBAAAAAAAAAAAowFABAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:42:06.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DAL_LichHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_LichHoc.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_LichHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_LichHoc.cs",
+              "RelativeToolTip": "DAL\\DAL_LichHoc.cs",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAAwGcAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:43:03.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UC_ThemKhoaHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\KhoaHocUC\\UC_ThemKhoaHoc.cs",
+              "ViewState": "AQIAAPkAAAAAAAAAAAAowAIBAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T16:56:43.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProvinceModels.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DTO\\ProvinceModels.cs",
+              "RelativeDocumentMoniker": "DTO\\ProvinceModels.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DTO\\ProvinceModels.cs",
+              "RelativeToolTip": "DTO\\ProvinceModels.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAUwAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:25:47.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DAL_UuDai.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_UuDai.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_UuDai.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_UuDai.cs",
+              "RelativeToolTip": "DAL\\DAL_UuDai.cs",
+              "ViewState": "AQIAAJwAAAAAAAAAAAAAAKAAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:33:41.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BLL_UuDai.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_UuDai.cs",
+              "RelativeDocumentMoniker": "BLL\\BLL_UuDai.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_UuDai.cs",
+              "RelativeToolTip": "BLL\\BLL_UuDai.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:35:02.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BLL_DangKyLop.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_DangKyLop.cs",
+              "RelativeDocumentMoniker": "BLL\\BLL_DangKyLop.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_DangKyLop.cs",
+              "RelativeToolTip": "BLL\\BLL_DangKyLop.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAAACQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:33:28.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UC_DangKyMoi.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_DangKyMoi.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_DangKyMoi.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_DangKyMoi.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_DangKyMoi.cs",
+              "ViewState": "AQIAAL8AAAAAAAAAAAAawMwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T10:26:50.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DAL_TaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_TaiKhoan.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_TaiKhoan.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\DAL\\DAL_TaiKhoan.cs",
+              "RelativeToolTip": "DAL\\DAL_TaiKhoan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:25:18.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UC_Taikhoan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UC_Taikhoan.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\UC_Taikhoan.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UC_Taikhoan.cs [Design]",
+              "RelativeToolTip": "..\\..\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UC_Taikhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T00:45:48.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UC_Taikhoan.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UC_Taikhoan.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\UC_Taikhoan.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UC_Taikhoan.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\UC_Taikhoan.cs",
+              "ViewState": "AQIAACYBAAAAAAAAAIAwwDABAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T23:34:04.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UC_UuDai.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UuDaiUC\\UC_UuDai.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\UuDaiUC\\UC_UuDai.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\UuDaiUC\\UC_UuDai.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\UuDaiUC\\UC_UuDai.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:28:34.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UC_BienLai.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_BienLai.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_BienLai.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_BienLai.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\DangKy_ThanhToanUC\\UC_BienLai.cs",
+              "ViewState": "AQIAAL0BAAAAAAAAAAAswMgBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:06:33.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UC_ThemLopHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_ThemLopHoc.cs",
+              "RelativeDocumentMoniker": "TechCenter-main\\UserControls\\LopHocUC\\UC_ThemLopHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\TechCenter-main\\UserControls\\LopHocUC\\UC_ThemLopHoc.cs",
+              "RelativeToolTip": "TechCenter-main\\UserControls\\LopHocUC\\UC_ThemLopHoc.cs",
+              "ViewState": "AQIAAA0CAAAAAAAAAAAIwBgCAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:47:05.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BLL_LichHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_LichHoc.cs",
+              "RelativeDocumentMoniker": "BLL\\BLL_LichHoc.cs",
+              "ToolTip": "C:\\Users\\Thinkpad\\Documents\\Ky7\\KhoaLuan\\KhoaLuan\\Final\\TechCenter-main\\TechCenter\\TechCenter_Winform-main\\BLL\\BLL_LichHoc.cs",
+              "RelativeToolTip": "BLL\\BLL_LichHoc.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAmwBUAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:39:39.206Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
